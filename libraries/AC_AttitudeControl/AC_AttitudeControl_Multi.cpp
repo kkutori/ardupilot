@@ -485,7 +485,7 @@ void AC_AttitudeControl_Multi::rate_controller_run_dt(const Vector3f& gyro, floa
     my_pid_info.D = tempinfo.D;
     my_pid_info.FF = tempinfo.FF;
     // send the PID values out over UDP
-    sock.sendto(&my_pid_info, sizeof(my_pid_info), "172.22.112.1", 9002);
+    sock.sendto(&my_pid_info, sizeof(my_pid_info), "172.22.112.1", 9010);
 
     _pd_scale_used = _pd_scale;
 

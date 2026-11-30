@@ -95,7 +95,7 @@ ax3_1 = subplot(1, 2, 1); hold on; grid on; P_env_plot2 = plot(ax3_1, time_sub, 
 ax3_2 = subplot(1, 2, 2); hold on; grid on; P_filt_freq_plot2 = plot(ax3_2, time_sub, P_filt_freq); I_filt_freq_plot2 = plot(ax3_2, time_sub, I_filt_freq); D_filt_freq_plot2 = plot(ax3_2, time_sub, D_filt_freq); xlim(ax3_2, [time(1), 0]); title(ax3_2, 'Filtered Freq (Hz)'); xlabel(ax3_2, 'time (s)');
 
 %% 3. UDP 网络初始化
-u = pnet('udpsocket', 9002);
+u = pnet('udpsocket', 9010);
 pnet(u, 'setreadtimeout', 0);
 bytes_read = 4 * 7; 
 
